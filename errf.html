@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive ChemE Grand Viva Q&A</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        @media print {
+            aside, header, button { display: none !important; }
+            body { background: white; padding: 0; }
+            .shadow-sm { box-shadow: none; border: none; }
+            section { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-blue-900 text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-14">
+                <h1 class="text-lg font-bold tracking-tight">ChemE Grand Viva Complete Guide</h1>
+                <button id="mobile-menu-btn" class="md:hidden text-white p-2">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row gap-8">
+        
+        <!-- Sidebar Navigation -->
+        <aside id="sidebar" class="hidden md:block w-full md:w-64 flex-shrink-0 relative">
+            <div class="md:sticky top-20 bg-white rounded-xl shadow-sm border border-slate-200 p-4 max-h-[85vh] overflow-y-auto">
+                <h2 class="text-sm uppercase tracking-wider font-bold text-slate-500 mb-3 border-b pb-2">Professors</h2>
+                <nav class="flex flex-col space-y-1 text-sm font-medium text-slate-700">
+                    <a href="#saikat" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Saikat Chakraborty</a>
+                    <a href="#basu" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">J.K. Basu</a>
+                    <a href="#jayanta" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Jayanta Chakraborty</a>
+                    <a href="#pradhan" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">N.C. Pradhan</a>
+                    <a href="#ray" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Saubrata Ray</a>
+                    <a href="#sengupta" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Sonali Sengupta</a>
+                    <a href="#neogi-s" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Swati Neogi</a>
+                    <a href="#sarkar" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Debasis Sarkar</a>
+                    <a href="#atta" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Arnab Atta</a>
+                    <a href="#neogi-sud" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Sudarsan Neogi</a>
+                    <a href="#deshpande" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">P.A. Deshpande</a>
+                    <a href="#meikap" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">B.C. Meikap</a>
+                    <a href="#sudipto" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Sudipto Chakrabarty</a>
+                    <a href="#monojit" class="hover:bg-blue-50 hover:text-blue-700 p-2 rounded transition">Monojit Chakrabarty</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 min-w-0 bg-white rounded-xl shadow-sm border border-slate-200 p-6 md:p-10">
+            
+            <div class="mb-10 pb-4 border-b border-slate-200">
+                <h1 class="text-3xl font-extrabold text-slate-900 mb-2">Grand Viva Answers</h1>
+                <p class="text-slate-500">Master compilation of all questions from the department question bank.</p>
+            </div>
+
+            <!-- 1. Saikat Chakraborty -->
+            <section id="saikat" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Saikat Chakraborty</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. Reynolds analogy correlations and its importance? What message does it convey and how does it relate mass, energy and momentum?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $St = f/2$ and $St_m = f/2$. It conveys that momentum, heat, and mass transfer in turbulent flow rely on identical physical transport mechanisms (macroscopic eddy mixing).</dd>
+                    
+                    <dt class="font-bold text-slate-800 mt-4">2. NS equations each term significance. Which term corresponds to friction factor?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Unsteady acc. + Convective acc. = Pressure gradient + Viscous diffusion + Gravity. The <strong>viscous term ($\mu\nabla^2\mathbf{v}$)</strong> corresponds to wall shear stress and thus friction factor.</dd>
+                    
+                    <dt class="font-bold text-slate-800 mt-4">3. What are different types of viscosity? (No, it's not dynamic and kinematic viscosity)</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Apparent viscosity (non-Newtonian), Extensional (Taylor) viscosity, Eddy viscosity (turbulent momentum transfer), and Bulk (volume) viscosity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. As a Zeroth order reaction is independent of concentration term and it takes infinite time for the completion, how will you control the reaction? What is the expression for its completion time?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: It does <em>not</em> take infinite time. Completion time is finite: $t = C_{A0}/k$. Control it by changing temperature (changes $k$) or feed rate.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. How will you calculate the heat transfer resistance for three cylinders kept in series?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Radial resistances are additive in series: $R_{tot} = \sum \frac{\ln(r_{i+1}/r_i)}{2\pi k_i L}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Which region has thicker boundary layer laminar or turbulent flow? Why?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Turbulent flow. Energetic macroscopic eddy mixing actively transports momentum much further from the wall into the free stream than slow molecular diffusion.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. If you want to add a mass transfer term in the Navier Stokes equation, what should be that term?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Mass transfer usually impacts NS via the boundary conditions (e.g., non-zero wall velocity due to injection/suction) or via bulk density/viscosity changes due to concentration.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Name some equilibrium and non equilibrium distillation process.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Equilibrium: Flash distillation, Theoretical tray columns. Non-equilibrium: Packed columns (rate-based transfer), Molecular distillation.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">9. Drying a mass transfer process or a heat transfer process. Give suitable reason.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: It is a simultaneous process. Heat must transfer to provide latent heat of vaporization; mass must transfer to remove the vaporized moisture from the solid matrix.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. Heat transfer basic equation</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Conduction: $q = -k\nabla T$. Convection: $q = h\Delta T$. Radiation: $q = \epsilon\sigma(T_1^4-T_2^4)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">11. Combination of conduction convection and radiation</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Analyzed using the Overall Heat Transfer Coefficient ($U$), where total resistance $1/UA$ is the sum of convective, conductive, and linearized radiative resistances in series.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. PID CONTROLLER EQUATION & DIFFERENCES AND HOW WE MEASURE IN LAB</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $u(t) = K_c [e(t) + \frac{1}{\tau_I}\int e(t)dt + \tau_D \frac{de(t)}{dt}]$. P fixes current error, I removes steady-state offset, D anticipates/dampens future error. Measured via Ziegler-Nichols step or cycling tests.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. He gave two parallel reactions and it is cstr and isothermal. How do we get the final product? Like what parameters we need to change for getting the final product.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Maximize selectivity. If the desired reaction has a higher order, maintain high reactant concentration (limit conversion). If it has a higher activation energy, increase temperature.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">14. Diff between laminar and turbulent boundary layer.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Laminar is thin with smooth velocity gradients. Turbulent is thicker, mixed via eddies, and has a very steep velocity gradient at the wall causing higher shear and heat transfer.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">15. What is eddy?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A swirling, macroscopic fluid packet or vortex within turbulent flow responsible for rapid mixing.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">16. How does the NS equation change for turbulent flow?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Becomes the Reynolds-Averaged Navier-Stokes (RANS) equation, decomposing velocity ($u = \bar{u} + u'$) and introducing the Reynolds stress tensor ($-\rho\overline{u'v'}$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">17. Kolmogorov exp for eddy?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Kolmogorov length scale represents the smallest, energy-dissipating eddies: $\eta = (\nu^3 / \epsilon)^{1/4}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">18. Stefan law for heat transfer?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Radiant heat flux of a black body is proportional to the 4th power of absolute temperature: $q = \sigma T^4$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">19. Analogy between heat, mass and momentum. mathematically prove it?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: When $Pr = Sc = 1$ and boundary conditions are identical (no pressure gradient), the dimensionless conservation PDEs for momentum, energy, and mass become mathematically identical, meaning their solutions ($f/2$, $Nu$, $Sh$) are equal.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">20. Pressure gradient resembling terms in NS equation for mass and heat transfer?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Heat: Viscous dissipation ($\Phi$) or internal generation ($q'''$). Mass: Volumetric chemical reaction rate ($R_A$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">21. How k is related to riv and IRR reaction</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Reversible: $K_{eq} = k_{fwd}/k_{rev}$. Irreversible: $k_{rev} \to 0$, so $K_{eq} \to \infty$ and the system is governed only by the forward rate constant.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">22. What is the genesis of all momentum analogies and their uses in transport.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Genesis: Fluid mixing (eddies/collisions) inherently transports heat, mass, and momentum simultaneously. Use: Predicting hard-to-measure heat/mass transfer coefficients from easy-to-measure friction data.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">23. How you will write the surface tension force in the NS equation and how it will look like.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Using the Continuum Surface Force (CSF) model, it's an added volume body force: $\mathbf{F}_{sv} = \sigma \kappa \delta_s \mathbf{n}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">24. Thermal conductivity in turbulent flow ?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Effective conductivity $k_{eff} = k_{fluid} + k_{turbulent}$. The turbulent part is a flow property dependent on eddy mixing, not a fluid property.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">25. Distillation is either mass transfer operation or heat and mass transfer both?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Both. Species diffuse across phases (mass transfer), requiring the continuous exchange of latent heat at the interface (heat transfer) to vaporize/condense.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">26. All the terms in the NS equation and their appearance in different different situations and differences between navier stoke and navier equation.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: NS governs viscous fluids (creeping flow ignores convection, inviscid ignores viscosity). Navier Equations govern linear elasticity and stress/strain displacement in solids.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">27. Energy equation in detail in heat transfer.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $\rho C_p (\frac{\partial T}{\partial t} + \mathbf{v}\cdot\nabla T) = k\nabla^2 T + \mu \Phi + q'''$. (Accumulation + Convection = Conduction + Viscous Dissipation + Internal Generation).</dd>
+                    
+                    <dt class="font-bold text-slate-800 mt-4">28. Given A (gaseous) and B (liquid) react only in the presence of C (solid). What are the steps?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: 1. Gas A dissolves in Liquid B. 2. Bulk diffusion to catalyst. 3. Pore diffusion. 4. Adsorption on active sites. 5. Surface reaction. 6. Desorption. 7. Diffusion back to bulk liquid.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">29. Give an example each for equilibrium and non-equilibrium distillation columns and why?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Eq: Tray column (designed based on theoretical equilibrium stages). Non-eq: Packed column (continuous gas-liquid contact governed by mass transfer rate kinetics).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">30. Isothermal CSTR A+B->R ($k_1$), B+R->S ($k_2$). A and B in 1:1 ratio. Want product S, params needed when $k_1/k_2 \to \infty$?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: If $k_1 \gg k_2$, R forms instantly. To maximize S, you need a high residence time ($\tau$) and must ensure excess B is available to push the slower second reaction forward.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">31. Is drying a mass transfer operation or not and why? What type of heat transfer?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Simultaneous mass and heat transfer. Internal MT governs moisture movement to surface. HT is typically convective (hot air blowing over solid).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">32. Re=100 vs Re=8000. Which boundary layer is thicker? Eddy size determination?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Re=8000 (turbulent) is thicker due to intense macroscopic mixing. Eddy size is determined by the Kolmogorov length scale $\eta = (\nu^3/\epsilon)^{1/4}$.</dd>
+                </dl>
+            </section>
+
+            <!-- 2. JK Basu -->
+            <section id="basu" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. J.K. Basu</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What is the difference between ideal and non ideal reactors?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ideal perfectly assumes complete backmixing (CSTR) or zero axial mixing (PFR). Non-ideal accounts for real-world dead zones, channeling, and short-circuiting.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. What does residence time mean? Expression and experimental method?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Average time fluid spends in the reactor. $\tau = V/v_0$. Measured via tracer experiments (pulse/step input) and finding the mean of the RTD curve.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Explain RTD curve (E curve)?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Residence Time Distribution ($E(t)$). Represents the fraction of fluid exiting the reactor at exactly time $t$. $\int_0^\infty E(t) dt = 1$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. What are the different types of input ways of injecting a tracer? What is step input and pulse input?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Pulse: Injecting all tracer instantaneously (Dirac delta). Step: Instantly switching feed to a continuous, constant concentration of tracer.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. What is Thiele Modulus? Tell the expression for first order reaction?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ratio of intrinsic surface reaction rate to internal pore diffusion rate. For 1st order: $\phi_1 = L \sqrt{k/D_{eff}}$. High modulus means severe diffusion limits.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. What is Dispersion number? Write the expression.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Dimensionless number characterizing axial backmixing. $N_D = D / (u L)$. $N_D \to 0$ means ideal plug flow.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. Define heat transfer coefficient.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Proportionality constant relating convective heat flux to the temperature driving force: $h = q / \Delta T$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Explain boiling phenomena, explain its different regimes and draw the curve.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Pool boiling curve (Flux vs $\Delta T_{excess}$): Free Convection $\to$ Nucleate Boiling (best HT) $\to$ Critical Heat Flux $\to$ Transition Boiling $\to$ Film Boiling (insulating vapor blanket).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">9. Reaction $A+2B \to 3C$. Calculate epsilon for A. Mix is 25% N2 and 75% A.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Fractional volume change $\epsilon_A = y_{A0} \delta$. Here $\delta = (3 - 3)/1 = 0$. Since moles do not change, volume is constant, $\epsilon_A = 0$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. What is the effectiveness factor?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ratio of the actual overall reaction rate within a catalyst pellet to the theoretical rate if the entire pellet interior were exposed to bulk surface conditions.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">11. Write Damkohlar no for 1st and 2nd order.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Reaction rate / Convective transport rate. 1st order: $Da = k\tau$. 2nd order: $Da = k C_{A0} \tau$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. How to find equilibrium constant?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Thermodynamically: $K = \exp(-\Delta G^\circ / RT)$. Kinetically: $K = k_{fwd}/k_{rev}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. Difference between bomb and vessel.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A bomb reactor is a heavily fortified, closed, constant-volume batch reactor specifically built to withstand extreme internal pressures without flow.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">14. When the performance equation of a PFR and a Batch reactor become the same.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: In constant density systems (liquids, or gas reactions with $\epsilon_A=0$), batch reaction time ($t$) becomes mathematically identical to PFR space-time ($\tau$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">15. How to design a batch reactor?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Calculate reaction time using $t = N_{A0} \int dX_A/(-r_A V)$. Add necessary downtime. Size the volume to meet the required daily production rate over the full cycle time.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">16. Why do we use multiple reactors?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: To achieve higher overall conversion, allow interstage heating/cooling (for highly endo/exothermic reactions), and manipulate concentration profiles to maximize selectivity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">17. State first and second law of thermodynamics.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: 1st: Energy is conserved. 2nd: Entropy of an isolated system always increases; heat transfers spontaneously only from hot to cold bodies.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">18. Tell Clausius Clapeyron equation.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Relates vapor pressure and temperature: $d(\ln P)/dT = \Delta H_{vap} / (RT^2)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">19. Why do we use interstage coolers in the compression cycle?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Cooling the gas between stages reduces its specific volume. Since compressor work is $\int V dP$, reducing volume drastically cuts the energy required for the next compression stage.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">20. Can you tell me the Van't Hoff equation?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Relates equilibrium constant to temperature: $d(\ln K)/dT = \Delta H^\circ_{rxn} / (RT^2)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">21. What is the expression of the Dittius Boelter equation?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $Nu = 0.023 Re^{0.8} Pr^n$, where $n=0.4$ for heating and $n=0.3$ for cooling.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">22. What is the significance of adiabatic line?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: On a Conversion vs. Temperature plot, it represents the energy balance pathway of a reactor operating with $Q=0$ (temperature rises/falls freely as conversion proceeds).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">23. Why we use adiabatic reactors and describe its uses as compared to other reactors.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Used when internal heat exchange is difficult or expensive, or for mild heats of reaction. Cheaper and simpler to construct than jacketed reactors.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">24. Fanning friction factor is used for?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Calculating pressure drop due to skin friction in pipes: $\Delta P = 2f\rho L v^2 / D$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">25. Difference between Nusselt number and Sherwood number.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Nusselt ($hL/k$) defines convective vs conductive heat transfer enhancement. Sherwood ($k_cL/D$) defines convective vs diffusive mass transfer enhancement.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">26. Series reaction A->B->C. Conc of B negligible in whole reaction. Condition?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: This occurs when the second rate constant is much larger than the first ($k_2 \gg k_1$), meaning B is consumed the instant it is formed.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">27. In parallel reaction what is selectivity?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The ratio of the formation rate (or final moles) of the desired product to the undesired product.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">28. Two-stage compression $P_1 \to P_2 \to P_3$. What is maximum amount of work required?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Maximum work occurs if there is zero intercooling. Minimum work is achieved with perfect intercooling when $P_2 = \sqrt{P_1 P_3}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">29. In which case work is higher, isothermal or adiabatic?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Adiabatic compression requires significantly more work than isothermal compression because the unmitigated temperature rise drastically increases specific volume.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">30. Explain the working of a centrifugal pump.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A rotating impeller flings fluid outward, imparting high kinetic energy. The stationary volute casing progressively widens, converting this kinetic energy into pressure energy.</dd>
+                </dl>
+            </section>
+
+            <!-- 3. Jayanta Chakraborty -->
+            <section id="jayanta" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Jayanta Chakraborty</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. Different heat transfer correlation</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Dittus-Boelter, Sieder-Tate, Colburn Analogy, and Zhukauskas correlations.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. What is viscosity correction factor and why is it used?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $(\mu_b / \mu_w)^{0.14}$ in Sieder-Tate. It corrects for the distortion of the velocity profile caused by steep temperature gradients altering the fluid's viscosity near the wall.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Natural convection</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Fluid flow driven entirely by density gradients (buoyancy forces) created by temperature differences, not by external mechanical pumps.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Types of condensation and it's explanation</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Filmwise (liquid forms continuous insulating layer, lowering HT) and Dropwise (droplets form and fall off, exposing bare surface, significantly higher HT).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. Single effect and multiple effect evaporator</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Single uses fresh steam once. Multiple reuses the vapor boiled off from the first effect as the heating medium for the next effect (operating at lower pressure), boosting steam economy.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Rankine cycle</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ideal power cycle: Pump (isentropic compression), Boiler (isobaric heat addition), Turbine (isentropic expansion), Condenser (isobaric heat rejection).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. Joule Thomson effect</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Temperature change of a real gas or liquid when forced through a valve or porous plug under an insulated, constant-enthalpy (isenthalpic) condition.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Different definitions of chemical potential</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The partial molar Gibbs free energy. It represents the change in total system energy upon adding one mole of a substance at constant T and P. It is the driving force for mass transfer.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">9. What is a cooling tower and its application?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A direct-contact heat exchanger where hot water is cooled by ambient air. Cooling is achieved primarily through the evaporation of a small fraction of the water.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. What is the friction factor and it's expression?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Dimensionless wall shear stress. Fanning friction factor $f = \tau_w / (0.5 \rho v^2)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">11. Friction factor correlation for turbulent flow.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: For turbulent flow in smooth pipes, the Blasius correlation is $f = 0.079 Re^{-0.25}$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. What is ficks law</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Diffusive mass flux is proportional to the concentration gradient: $J_A = -D_{AB} \nabla C_A$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. What is view factor</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The geometric fraction of total radiation leaving surface $i$ that directly strikes surface $j$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">14. Laws of radiation.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Planck's (spectral distribution), Wien's (peak wavelength shift), Stefan-Boltzmann (total emissive power), Kirchhoff's (emissivity = absorptivity).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">15. Working of a shell and tube heat exchanger.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: One fluid flows through a tube bundle, another flows outside the tubes in a shell. Baffles direct shell-side fluid in cross-flow to induce turbulence and prevent tube vibration.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">16. What is absorption and stripping, and difference between them.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Absorption transfers a solute from a gas to a liquid solvent. Stripping is the exact reverse, transferring solute from a liquid to a gas phase.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">17. WHAT IS AN EVAPORATOR?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Equipment used to concentrate a solution by boiling off the volatile solvent (usually water) leaving behind a non-volatile solute.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">18. DRAW A MULTISTAGE EVAPORATOR...</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: (Conceptual) Forward feed: Steam and weak feed (e.g., 10%) enter Effect 1. Vapor 1 heats Effect 2. Liquid moves 1 -> 2 -> 3, getting more concentrated (e.g., 20% -> 40%).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">19. TEMPERATURE PROFILE IN A CYLINDRICAL PIPE</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: For fully developed laminar flow with constant wall heat flux, the radial profile is parabolic. For conduction through composite walls, it drops logarithmically.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">20. WHAT IS UNIVERSAL VELOCITY</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A dimensionless velocity profile ($u^+$ vs $y^+$) for turbulent flow, split into a viscous sublayer, buffer zone, and a logarithmic core region.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">21. WHAT IS AN IDEAL GAS</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Theoretical gas whose particles occupy no volume and exert no intermolecular attractive forces. Follows $PV=nRT$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">22. GIVE SOME EXAMPLE OF NON IDEAL GAS EQUATION</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Van der Waals, Redlich-Kwong, Peng-Robinson, Virial Equation of State.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">23. HOW TO CALCULATE MASS TRANSFER COEFFICIENT</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Empirically using dimensionless correlations ($Sh = f(Re, Sc)$) or theoretically via Film Theory, Penetration Theory, or Surface Renewal Theory.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">24. NAME SOME DIMENSIONLESS NUMBER FOR MASS TRANSFER</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Sherwood number ($Sh$), Schmidt number ($Sc$), Reynolds number ($Re$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">25. NAME SOME ANALOGIES</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Reynolds Analogy, Chilton-Colburn Analogy, Prandtl Analogy, von Karman Analogy.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">26. Define joule thomson effect and joule thomson coefficient</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: JT Effect: Temp change during isenthalpic expansion. Coefficient $\mu_{JT} = (\partial T/\partial P)_H$. Positive means gas cools, negative means it warms upon expansion.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">27. Importance of activity, activity coeff, fugacity coeff, fugacity</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: They quantify thermodynamic deviations from ideal behavior. Activity relates to liquid non-idealities; fugacity acts as an "effective pressure" for gas non-idealities.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">28. Cooling tower, multipass heat exchanger. And difference between them</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Cooling tower relies on direct contact and evaporative mass transfer. Multipass HEX is indirect (fluids separated by wall), relying purely on sensible heat transfer.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">30. What is Raoult's law, henry law and differentiate</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Raoult's: Applies to ideal mixtures/solvents, $P_i = x_i P_i^{sat}$. Henry's: Applies to dilute solutes, $P_i = x_i H$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">31. How can you measure activity coeff?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Experimentally using VLE data (ebulliometry) by measuring bubble points and calculating via modified Raoult's law: $\gamma_i = y_i P / (x_i P_i^{sat})$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">32. What is the Grashof number, it's physical significance?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ratio of buoyancy forces to viscous forces. It dictates the flow regime (laminar vs. turbulent) in natural convection systems.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">34. How many parameters are there in the van der Waals equation & what are they?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Two parameters: $a$ and $b$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">35. What is the significance of a & b in the van der Waals equation?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $a$ corrects for intermolecular attractive forces. $b$ corrects for the finite volume occupied by the gas molecules (excluded volume).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">36. A -> B -> C is a series reaction. What will the concentration profile look like of A, B, C with time.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A decays exponentially. B starts at 0, rises to a maximum peak, then decays. C starts at 0 and rises continuously in an S-curve to a steady maximum.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">37. Difference between hydrodynamic and thermal boundary layer? Which constant specifies thickness?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Hydrodynamic is where velocity gradients exist; Thermal is where temperature gradients exist. The Prandtl number ($Pr = \nu/\alpha$) determines their relative thickness.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">38. Where do we use a ternary diagram? Can you draw it?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Used in Liquid-Liquid Extraction to plot phase equilibria of 3 components (solvent, solute, carrier) on an equilateral triangle.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">39. What is Stoke's law? Show the balancing used in Stoke's law.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Drag force on a sphere in creeping flow: $F_D = 6\pi\mu R v$. Terminal velocity balance: Drag Force + Buoyancy Force = Gravitational Force.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">40. What is a Jaw Crusher?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Primary size-reduction equipment that crushes large, hard materials by compressing them between a stationary jaw and a moving, swinging jaw.</dd>
+                </dl>
+            </section>
+
+            <!-- 4. Narayana Chandra Pradhan -->
+            <section id="pradhan" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Narayana Chandra Pradhan</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. Assumption taken during the interfacial mass transfer</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: We assume both phases are in instantaneous thermodynamic equilibrium directly at the two-phase interface ($y_i = m x_i$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. Is that assumption valid? Why?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Yes. The interface has negligible thickness/volume, so mass cannot accumulate there, making the transfer across it effectively instantaneous compared to bulk diffusion.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. How to calculate overall mass transfer coefficient? On which parameter it is dependent?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $1/K_L = 1/k_L + 1/(H k_G)$. It depends on individual film coefficients (hydrodynamics) and the equilibrium distribution coefficient (solubility/Henry's constant).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Solubility of ammonia in water.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Extremely high due to intense hydrogen bonding and acid-base interactions.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. How can we decided solute is soluble in particular solvent</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: "Like dissolves like." Polar solutes dissolve in polar solvents (dipole/H-bonding), non-polar in non-polar (van der Waals forces).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. In which type of chemical reaction mass transfer rate is important?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Heterogeneous reactions (e.g., solid-catalyzed gas reactions, gas-liquid reactions) where reactants must physically diffuse across phases to react.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. How can we increase the mass transfer rate or mass transfer coefficient</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Increase agitation (thins the boundary layer, increasing $k$), increase interfacial area (smaller bubbles), or increase temperature (increases diffusivity).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. External vs internal mass transfer in CRE. Parameters they depend on?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: External depends on bulk fluid velocity ($Re$), fluid properties ($Sc$), and particle size. Internal depends on pore diameter, catalyst porosity, and tortuosity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. What is Gibbs free energy?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The maximum reversible, non-expansion work a system can perform at constant T and P. Predicts reaction spontaneity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. Difference in biot and nusselt no.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Both are $hL/k$. Biot evaluates <strong>solid</strong> internal resistance (uses solid $k$). Nusselt evaluates <strong>fluid</strong> convective enhancement (uses fluid $k$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">14. Why concentration should be measured on the basis of limiting reactant.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The limiting reactant defines the absolute maximum possible extent of the reaction and prevents mass balances from calculating conversions > 100%.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">16. IN HYDROGENATION OF VEGETABLE OIL WITH NICKEL CATALYST WHICH TYPE OF REACTOR WOULD YOU PREFER.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Mechanically Agitated Tank (Slurry Reactor). High shear is required to disperse gas (H2) into the viscous liquid (oil) and suspend the solid catalyst particles.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">17. SHELL AND TUBE HEAT EXCHANGER WHERE A SATURATED STEAM IS USED... CO CURRENT OR COUNTER CURRENT?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: It does not matter. Saturated steam condenses isothermally. With a flat temperature profile for one stream, the LMTD is mathematically identical for both.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">20. Differentiate tray column and packed absorption tower</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Tray is stagewise, handles solids well, higher pressure drop. Packed provides continuous contact, is best for corrosive/foaming liquids, lower pressure drop.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">22. Difference between evaporator and distillation column?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Evaporator concentrates a non-volatile solute by boiling off a volatile solvent. Distillation separates two or more volatile components based on relative volatilities.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">24. Interphase mass transfer? Explain Film theory.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Mass transfer across a phase boundary. Film theory assumes steady-state molecular diffusion occurs across two stagnant fluid films immediately adjacent to the interface.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">27. What are the difficulties during finding mass transfer coefficients?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: In multiphase systems (like bubbling columns), it is nearly impossible to accurately measure the specific interfacial area ($a$). Thus, we measure $k_c a$ combined.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">29. Absorption is taking place in tray column and packed column, what will be the dispersed phase in respective columns?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Tray: Gas is dispersed (bubbles through liquid pools). Packed: Liquid is dispersed (flows as thin films over packing), gas is continuous.</dd>
+                </dl>
+            </section>
+
+            <!-- 5. Saubrata Ray -->
+            <section id="ray" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Saubrata Ray</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What is Boundary layer?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Thin layer of fluid near a bounding surface where velocity gradients are significant and viscous forces dominate over inertial forces.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. Boundary layer in inviscid flow.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: It does not exist. An inviscid fluid ($\mu=0$) exerts no shear stress, allowing it to slip perfectly along the wall with a uniform velocity profile.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. How do you identify that your waste is hazardous?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Conduct a TCLP test and evaluate four characteristics: Ignitability, Corrosivity, Reactivity, and Toxicity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Split Range control</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A control strategy where a single controller output signal commands two different final control elements operating in sequence (e.g., heating vs cooling valves).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. Cascade Control</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A setup with two nested loops. The primary (master) controller adjusts the setpoint of a secondary (slave) controller to reject fast inner disturbances.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. What is an ODE, when will it be called non-linear?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ordinary Differential Equation (one independent variable). Non-linear if the dependent variable/derivatives are squared, multiplied together, or inside transcendental functions.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. Unit of mass transfer coefficient and molecular diffusivity and the difference between them</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: MTC: $m/s$. Diffusivity: $m^2/s$. MTC is a bulk flow property (convection + diffusion); diffusivity is an intrinsic molecular transport property.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. Lightest product from the refinery?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Fuel Gas (methane/ethane) or LPG (propane/butane).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. How is boundary layer flow different from mainstream flow?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Boundary layer flow is dominated by viscous shear and is rotational. Mainstream flow is effectively inviscid, irrotational, and uniform.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">14. What are transcendental equations?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Equations containing functions like exponentials, logarithms, or trigonometric terms that cannot be solved via finite polynomials.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">17. What do you mean by tclp?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Toxicity Characteristic Leaching Procedure. Simulates landfill leaching to characterize hazardous waste.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">18. For a 1 m * 1 m tray suggests the suitable polymeric material of construction, processing steps and technique used?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: PTFE (Teflon) or PVDF due to extreme chemical resistance. Processed via specialized techniques like compression molding or ram extrusion (they do not melt-flow normally).</dd>
+                </dl>
+            </section>
+
+            <!-- 6. Sonali Sengupta -->
+            <section id="sengupta" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Sonali Sengupta</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What is the unit of MTC?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $m/s$ (when using a concentration driving force of $mol/m^3$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. Efficiency of HEX, how to calculate this.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $\epsilon = Q_{actual} / Q_{max} = C_h(T_{hi} - T_{ho}) / [C_{min}(T_{hi} - T_{ci})]$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Dirt factor, (Fouling factor)-Its causes and how to account for that.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Added thermal resistance due to scale, biology, or coke. Accounted for by adding a fouling resistance term ($R_f$) to the Overall Heat Transfer Coefficient ($U$) equation.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Overall U expression in HEX, including Rf and Ri.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $1/U_o = 1/h_o + R_{fo} + \frac{r_o}{k}\ln(r_o/r_i) + R_{fi}(r_o/r_i) + (1/h_i)(r_o/r_i)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. Hydraulic Radius, where it is used?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Cross-sectional flow area divided by wetted perimeter. Used to calculate equivalent diameter ($D_e = 4 r_H$) for pressure drop in non-circular ducts.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Ficks Second Law.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Describes non-steady state diffusion: $\frac{\partial C_A}{\partial t} = D_{AB} \nabla^2 C_A$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. What is the q line? Value of q for different types of feed</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Represents feed thermal condition in McCabe-Thiele. Subcooled ($q>1$), Bubble point ($q=1$), Mixture ($0<q<1$), Dew point ($q=0$), Superheated ($q<0$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Why do we use hydraulic radius and not the normal radius?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Normal radius only works for perfect circles. Hydraulic radius allows mapping arbitrary duct shapes into equivalent standard pipe flow correlations.</dd>
+                </dl>
+            </section>
+
+            <!-- 7. Swati Neogi -->
+            <section id="neogi-s" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Swati Neogi</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. How to calculate rate of mass transfer if mass transfer coefficient is not given?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Use Fick's Law of diffusion if it's a stagnant layer, or use empirical correlations (Sherwood number) to find the MTC.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Number analogous to Nusselt Number in mass transfer</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Sherwood Number ($Sh = k_c L / D_{AB}$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. There are two tanks one filled with oil and other with water, separated by a wall. How will heat transfer take place?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Convection from hot fluid to wall $\to$ Conduction through the solid wall $\to$ Convection from wall to cold fluid.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Knudsen diffusion application?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Occurs when pore size is smaller than the mean free path of gas molecules. Applied in catalyst pore diffusion and gas separation membranes.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. What are the different types of boundary layer?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Hydrodynamic (velocity), Thermal (temperature), and Concentration (mass transfer). They can be laminar or turbulent.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">1. Mass transfer theories?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Film Theory (steady diffusion across stagnant film), Penetration Theory (unsteady diffusion), Surface Renewal Theory (random fractional renewal).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Difference between nusselts number and biot number?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Nu evaluates fluid convective enhancement ($hL/k_{fluid}$). Biot evaluates internal solid conduction resistance vs external convection ($hL/k_{solid}$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. Why are chemical engineers so fond of dimensionless numbers?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: They vastly reduce the number of variables needed to run experiments, generalize correlations across different fluids, and allow scale-up from lab to industry.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. How can we remove fouling/salt deposition in a pipe using a solvent?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Chemical dissolution via Cleaning-In-Place (CIP), circulating a solvent at highly turbulent velocities to maximize mass transfer and shear stress for removal.</dd>
+                </dl>
+            </section>
+
+            <!-- 8. Debasis Sarkar -->
+            <section id="sarkar" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Debasis Sarkar</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. Which equation do you use in presence of convective and conductive heat transfer with chemical reaction?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Thermal energy conservation: $\rho C_p (\frac{\partial T}{\partial t} + \mathbf{v}\cdot\nabla T) = k\nabla^2 T + (-\Delta H_{rxn})(-r_A)$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. What are the various advanced controllers?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Model Predictive Control (MPC), Adaptive Control, Cascade Control, Feedforward Control, Neural Networks.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. What is bifurcation?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A sudden, qualitative topological change in a dynamic system's stability behavior (e.g., from stable steady-state to sustained oscillations) when a parameter crosses a threshold.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. How to calculate Diffusivity?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Chapman-Enskog or Fuller equation (for gases). Wilke-Chang correlation or Stokes-Einstein (for liquids).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Difference between binary and multicomponent distillation (operating conditions)?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Binary features sharp, constant boiling temperatures at top/bottom. Multicomponent has distributed temperature profiles throughout and requires tracking key/non-key components.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">9. How to control top product purity in a binary distillation column?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Cascade control: A temperature sensor on a sensitive top tray acts as the master, automatically adjusting the setpoint of the reflux flow controller (slave).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. Name 3 analytical methods to solve a PDE.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Separation of variables, Method of Characteristics, and Integral Transforms (Laplace/Fourier).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">11. What is stiff ODE?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A system with widely varying time scales (e.g., extremely fast rxn mixed with slow transport), causing numerical instability and requiring implicit solvers.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. How can we find the eigenvalues of a given matrix?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: By solving the characteristic equation: $\det(A - \lambda I) = 0$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Difference between thermodynamics and heat transfer.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Thermo deals with equilibrium states and total energy exchanged. Heat Transfer determines the <em>rate</em> (time) at which that energy is exchanged.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. What is the state space model?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A mathematical representation of a physical system as a set of input, output, and state variables related by first-order differential matrix equations ($x' = Ax + Bu$).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Difference between the dynamics of a manometer and 2 tanks in a series system?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Manometer is a 2nd-order underdamped system (oscillates). 2 tanks in series is a 2nd-order overdamped system (slow response, no oscillation).</dd>
+                </dl>
+            </section>
+
+            <!-- 9. Arnab Atta -->
+            <section id="atta" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Arnab Atta</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What is the difference between evaporation and drying?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Evaporation boils bulk solvent using heat. Drying removes residual trace moisture from a solid matrix via evaporation below the boiling point, driven by air concentration gradients.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. Why do we study evaporation in HT and drying in MT?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Evaporation rate is limited entirely by heat supply rate. Drying rate is primarily governed by slow internal mass diffusion of moisture through the solid.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Dispersion number?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $N_D = D / uL$. Characterizes the degree of axial backmixing in flow reactors.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Convection and advection difference</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Advection is transport purely via bulk fluid motion. Convection is the sum of advection and molecular diffusion.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. What is thermal diffusivity? Tell the expression.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: $\alpha = k / (\rho C_p)$. Measures how fast heat propagates through a material compared to its ability to store thermal energy.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. What is entropy? How do we measure it?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A thermodynamic measure of disorder or unavailable energy. Measured indirectly via heat capacity integration: $\Delta S = \int (C_p/T)dT$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">11. What is fugacity? Which chemical engineering subject deals with it?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: An "effective pressure" replacing mechanical pressure to correct for non-ideal gas behavior. Dealt with in Chemical Engineering Thermodynamics.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. What is a grey body?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A theoretical body whose monochromatic emissivity is constant and independent of wavelength, making it a constant fraction of a perfect black body.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">1. What is Knudsen Number?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Ratio of the molecular mean free path to the physical characteristic length (like a pore diameter). If $>1$, molecules collide with walls more than each other.</dd>
+                </dl>
+            </section>
+
+            <!-- 10. Sudarsan Neogi -->
+            <section id="neogi-sud" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Sudarsan Neogi</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What do you mean by molecularity and order? What is the order of bimolecular reaction?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Molecularity = integer number of molecules colliding in an elementary step. Order = empirical rate exponent. A bimolecular elementary reaction is strictly 2nd order.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. What is the principle of thermocouple? What materials are used? Give an example.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Seebeck effect: Voltage generated at the junction of two dissimilar metals is proportional to temperature difference. Example: Type K (Chromel-Alumel).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. What is a pseudo 1st order reaction? Give an example</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A higher-order reaction that behaves 1st order because one reactant is in such massive excess its concentration doesn't change. Example: Hydrolysis of an ester in water.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">12. Basic difference between feed forward and feedback control system.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Feedforward measures input disturbances and acts preemptively. Feedback measures the final output error and acts retroactively after the upset occurs.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">13. Applications of P, Pl and PID controllers. Which controller is used in which case?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: P: Liquid level tanks (offset acceptable). PI: Flow control (offset unacceptable, noisy). PID: Temperature control (slow systems requiring anticipation/derivative action).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">18. What is Chemical Potential?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Partial molar Gibbs free energy. Dictates phase equilibrium (must be equal across phases) and reaction spontaneity.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">20. What is fouling of a catalyst? How does it affect the conversion of products?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Physical deposition of substances (like coke) onto active sites or blocking pores. It severely reduces reaction rates, lowering final conversion over time.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">1. Example of variable head and variable area rotameter</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Variable head: Orifice plate or Venturi meter. Variable area: Rotameter.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">3. Use of pitot tube</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Measures local point velocity in a flow field by comparing stagnation (total) pressure to static pressure.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. Which type of heat exchanger will you use to when we have a corrosive liquid</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Teflon (PTFE) lined exchangers, graphite block exchangers, or Titanium shell-and-tube.</dd>
+                </dl>
+            </section>
+
+            <!-- 11. P.A. Deshpande -->
+            <section id="deshpande" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Parag A. Deshpande</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. What is chemical potential? What is the condition for equilibrium ?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Partial molar Gibbs free energy. At equilibrium, the chemical potential of any given species must be exactly identical across all phases.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. How can we linearize the rate constant arrhenius equation. What does the slope signify?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Take natural log: $\ln(k) = \ln(A) - (E_a/R)(1/T)$. Plotting $\ln(k)$ vs $1/T$ yields a straight line with a slope of $-E_a/R$, allowing calculation of Activation Energy.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. For the same conversion which will require higher volume:CSTR and PFR. Explain this graphically.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: CSTR requires higher volume. On a Levenspiel plot ($1/-r_A$ vs $X$), PFR is the area under the curve, while CSTR is the entire bounding rectangle hitting the lowest final rate.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">Which will be a more preferable model for positive order reactions: (CSTR followed by PFR) OR (PFR followed by CSTR) and why?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: PFR followed by CSTR minimizes total volume. You want to run the PFR first where reactant concentration (and therefore reaction rate) is highest.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">1. A nth order system can only be represented by nth order differential equation or a set of first order differential equation</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Any $n$th order linear differential equation can be rewritten as a system of exactly $n$ coupled first-order differential equations (State Space model).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. Is it compulsory to use a deviation variable?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Not compulsory, but highly advantageous in Process Control because it zeroes out initial conditions, drastically simplifying the application of Laplace Transforms.</dd>
+                </dl>
+            </section>
+
+            <!-- 12. BC Meikap -->
+            <section id="meikap" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. B.C. Meikap</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">1. Steps to design a multicomponent distillation column</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: 1. Specify light/heavy key recoveries. 2. Min stages via Fenske. 3. Min reflux via Underwood. 4. Actual stages via Gilliland. 5. Feed stage via Kirkbride.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">2. What is the heavy key component?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The least volatile component present in the feed that is allowed to appear in the top distillate product in small, specified trace amounts.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Which has higher efficiency between bubble cap tray and sieve tray?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Sieve trays generally have higher efficiency at normal design capacity. However, Bubble caps have a much better turndown ratio (won't weep at low vapor rates).</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. Maximum height upto which groundwater can be pumped using tube well/hand pump etc.</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Theoretical max is ~10.3m (atmospheric pressure limit, $1 \text{ atm} = \rho g h$). Practically ~7m due to pipe friction and water vapor pressure causing cavitation.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. Can rotameter be used in a horizontal pipe?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Normal rotameters cannot, as they balance upward fluid drag against downward vertical gravity. A special spring-loaded rotameter is required for horizontal pipes.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">10. In a CSTR, which among 0,1,2,3rd order reactions would you prefer and why?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Zero order. For zero order, the required volume of a CSTR is identical to a PFR. For all higher positive orders, CSTR requires a massively larger volume.</dd>
+                </dl>
+            </section>
+
+            <!-- 13. Sudipto Chakrabarty -->
+            <section id="sudipto" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Sudipto Chakrabarty</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">2. What is the minimum reflux ratio?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The lowest possible reflux ratio that achieves the desired separation, but results in an operating line pinching the equilibrium curve, requiring an infinite number of trays.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Why it's impossible to completely eliminate the error in Proportional controllers?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Equation is $u = K_c \times e + bias$. To output a new steady-state value different from the bias (to handle a load change), the error ($e$) must inherently be non-zero.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">7. What is a fluidised bed?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: A reactor where solid particles are suspended and agitated by an upward-flowing gas or liquid, causing the bed to behave hydrodynamically like a boiling fluid.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">8. Can you relate fluidisation with terminal velocity?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: The upward fluidization velocity must be greater than the minimum fluidization velocity, but strictly less than the particle terminal velocity (otherwise particles elutriate/blow out).</dd>
+                </dl>
+            </section>
+
+            <!-- 14. Monojit Chakrabarty -->
+            <section id="monojit" class="mb-14 scroll-mt-20">
+                <h2 class="text-2xl font-bold text-blue-900 border-b-2 border-blue-100 pb-2 mb-4">Prof. Monojit Chakrabarty</h2>
+                <dl class="space-y-4 text-sm md:text-base">
+                    <dt class="font-bold text-slate-800">2. When to use Extraction and distillation and if both do not work what will you go for?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Use distillation if relative volatility is high. Use extraction if BPs are close or form an azeotrope. If neither works, use Membrane Separation, Crystallization, or Adsorption.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">4. Derivation of hagen poiseuille equation?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Force balance on cylindrical fluid element $\to$ parabolic velocity profile $\to$ integrate velocity over the cross-sectional area to get volumetric flow rate: $\Delta P = 8\mu L Q / \pi R^4$.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">5. What is turbulence and turbulent velocity and how to write the NSS equation in case of turbulent velocity?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: Chaotic, highly mixed flow. NS becomes RANS by decomposing velocity $u = \bar{u} + u'$, introducing Reynolds stresses ($-\rho\overline{u'v'}$) that require closure models.</dd>
+
+                    <dt class="font-bold text-slate-800 mt-4">6. What is prandtl mixing length ?</dt>
+                    <dd class="text-slate-600 ml-4 border-l-2 border-blue-200 pl-3">Ans: In turbulence modeling, it is the characteristic transverse distance an eddy travels before it loses its identity and perfectly mixes its momentum with the surrounding fluid.</dd>
+                </dl>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition" title="Back to top">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+    </button>
+
+    <script>
+        // Mobile Sidebar Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const sidebar = document.getElementById('sidebar');
+        
+        btn.addEventListener('click', () => {
+            sidebar.classList.toggle('hidden');
+            if(!sidebar.classList.contains('hidden')) {
+                sidebar.classList.add('absolute', 'z-40', 'w-full', 'bg-white', 'shadow-xl', 'p-4', 'top-14', 'left-0');
+            } else {
+                sidebar.classList.remove('absolute', 'z-40', 'w-full', 'bg-white', 'shadow-xl', 'p-4', 'top-14', 'left-0');
+            }
+        });
+
+        // Close mobile sidebar on link click
+        document.querySelectorAll('#sidebar a').forEach(link => {
+            link.addEventListener('click', () => {
+                if(window.innerWidth < 768) sidebar.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
